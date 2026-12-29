@@ -1,0 +1,23 @@
+# Caches de Python
+__pycache__/
+*.pyc
+
+# Caches de macOS
+.DS_Store
+
+# Artefactos de ejecuciones de la API (se regeneran; no son parte de la propuesta)
+salidas/cargas_api_opentheso.jsonl
+salidas/informe_importacion_api.txt
+salidas/checkpoint_importacion_api.txt
+salidas/errores_importacion_api.txt
+salidas/descripcion_tesuro.md
+salidas/informa_verificacion.txt
+
+# Documentación sin terminar
+METHODOLOGIE.md
+PENDIENTES.md
+
+# Scripts de pruebas y experimentación de la API (no forman parte de la propuesta)
+VID-normalization/generar_csv_opentheso.py
+VID-normalization/importar_api_opentheso.py
+VID-normalization/probar_api_opentheso.py
