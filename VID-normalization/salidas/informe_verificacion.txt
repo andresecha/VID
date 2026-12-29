@@ -1,0 +1,33 @@
+INFORME DE VERIFICACIÓN - Importación VID -> Opentheso
+============================================================
+
+CONCEPTOS
+  Total de conceptos exportados: 1106
+  Cabeceras francesas GENERADAS automáticamente: 170
+    (170 venían sin cabecera francesa en la fuente)
+  Conceptos que AÚN quedan sin etiqueta francesa: 0
+  Notas de conservación generadas en padres (scopeNote@fr): 110
+  Notas históricas (cita bibliográfica, historyNote@fr): 1106
+  'Diplomatique' (VID_0) extraído a Markdown: sí
+
+ETIQUETAS (tras asignar pref/alt por lengua)
+  Lenguas detectadas (15): fr, de, la, es, it, en, ca, pt, ro, el, ar, nl, ru, eu, tr
+  Total prefLabel (una por lengua y concepto): 4019
+  Total altLabel: 1209
+  Total definiciones: 1080
+
+RELACIONES
+  broader (jerárquicas): 1108
+  narrower (jerárquicas): 3
+  related (asociativas, RDF + HTML): 590
+
+FUSIÓN DE RELACIONES ASOCIATIVAS (RDF + HTML)
+  Pares related solo del RDF (inicio): 558
+  Enlaces cruzados encontrados en el HTML: 0
+  Enlaces resueltos por coincidencia exacta: 0
+  Enlaces resueltos por forma singular: 0
+  Enlaces NO resueltos (ver CSV aparte): 0
+  Enlaces ambiguos (>1 destino posible): 0
+  Pares related NUEVOS aportados por el HTML: 0
+  Pares related totales (no dirigidos, final): 558
+
